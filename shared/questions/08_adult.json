@@ -1,0 +1,428 @@
+{
+  "schemaVersion": 1,
+  "game": "PickSide",
+  "locale": "ko-KR",
+  "playerRange": [
+    2,
+    4
+  ],
+  "cardCount": 40,
+  "rules": {
+    "twistReveal": "after_first_vote_results",
+    "adultPolicy": "off_by_default_require_all_adults_and_unanimous_opt_in",
+    "passAllowed": true,
+    "noRepeatWithinSession": true,
+    "seatOrder": "clockwise_skip_empty_seats",
+    "whenTwoPlayers": "left_and_right_both_mean_the_other_player"
+  },
+  "packs": [
+    {
+      "id": "adult",
+      "name": "19금·성인 연애",
+      "adultOnly": true,
+      "count": 40
+    }
+  ],
+  "cards": [
+    {
+      "id": "adult-01",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "휴대폰 공개, 어느 쪽이 나아?",
+      "optionA": "무슨 일이 있어도 절대 휴대폰 안 보여주는 애인",
+      "optionB": "나도 보여줄 테니 너도 보여달라는 애인",
+      "twist": "한 번 정한 규칙을 연애하는 내내 지켜야 한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-02",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽이 더 화나?",
+      "optionA": "헌팅하다 걸린 애인",
+      "optionB": "인스타로 DM 하다 걸린 애인",
+      "twist": "둘 다 상대에게 먼저 말을 걸었다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-03",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "내 이상형에 더 가까운 쪽은?",
+      "optionA": "몸매는 취향 아닌데 얼굴이 이상형",
+      "optionB": "얼굴은 취향 아닌데 몸매가 이상형",
+      "twist": "성격과 대화 스타일까지 똑같다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-04",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "딱 하나만 허락한다면?",
+      "optionA": "남사친·여사친이랑 1박 2일 여행 보내주기",
+      "optionB": "전 여친·전 남친이랑 술 마시는 거 허락해 주기",
+      "twist": "둘 다 단둘이 만나는 자리라면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-05",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "친구에게 어떤 애인이 더 곤란해?",
+      "optionA": "내 친구에게 과하게 친절한 애인",
+      "optionB": "내 친구에게 무례한 애인",
+      "twist": "그 친구가 매주 만나는 절친이라면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-06",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "연애할 때 더 잘 맞는 쪽은?",
+      "optionA": "밀당하는 애인",
+      "optionB": "너무 솔직한 애인",
+      "twist": "다툰 날에도 평소랑 똑같이 행동한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-07",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "누구에게 더 배신감을 느껴?",
+      "optionA": "애인에게 끼 부리는 절친",
+      "optionB": "절친에게 끼 부리는 애인",
+      "twist": "상대방이 바로 선을 그었다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-08",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘 중 하나를 감수한다면?",
+      "optionA": "군대 재입대",
+      "optionB": "10년 동안 여친 없기 (썸도 안 됨)",
+      "twist": "재입대하면 예전 동기들과 다시 복무한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-09",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽이 더 신경 쓰여?",
+      "optionA": "남사친·여사친 30명 있는 애인",
+      "optionB": "남사친·여사친이 1명뿐인데 자주 만나는 애인",
+      "twist": "30명은 모임에서만, 한 명은 단둘이 만난다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-10",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "누구와 사귀는 게 더 편할까?",
+      "optionA": "절친 동생이랑 사귀기",
+      "optionB": "동생 절친이랑 사귀기",
+      "twist": "헤어져도 명절마다 마주친다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-11",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "더 마음에 드는 애정 표현은?",
+      "optionA": "매일 사랑한다는 말 해 주는 애인",
+      "optionB": "한 달에 한 번 갖고 싶은 선물 사 주는 애인 (사랑한다는 말 절대 안 함)",
+      "twist": "선물은 늘 말하지 않아도 내 취향에 딱 맞는다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-12",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "같이 밥 먹기 더 힘든 쪽은?",
+      "optionA": "음식 나오자마자 10초 컷 하는 애인",
+      "optionB": "음식 식을 때까지 사진 찍는 애인",
+      "twist": "같이 나눠 먹는 메뉴만 주문할 수 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-13",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "로또 1등에 당첨됐다면?",
+      "optionA": "애인에게 알린다",
+      "optionB": "안 알린다",
+      "twist": "애인과 반씩 돈을 내고 산 복권이라면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-14",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "데이트 중 더 답답한 애인은?",
+      "optionA": "내가 폰으로 시간만 봐도 불같이 화내는 애인",
+      "optionB": "데이트 중에 시도 때도 없이 휴대폰 보는 애인",
+      "twist": "일주일에 딱 두 시간만 만날 수 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-15",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "데이트할 때 더 참기 힘든 건?",
+      "optionA": "데이트할 때마다 방귀 뀌는 애인",
+      "optionB": "데이트할 때마다 트림하는 애인",
+      "twist": "친구들과 함께 있는 자리에서도 똑같다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-16",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "이별할 때 더 힘든 상대는?",
+      "optionA": "힘들 때 이별 통보하는 애인",
+      "optionB": "이별 통보할 때마다 매달리는 애인",
+      "twist": "같은 일로 이미 두 번 헤어졌다가 만났다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-17",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽이 더 민망해?",
+      "optionA": "야동 보다가 애인에게 걸리기",
+      "optionB": "애인이 야동 보는 거 알아버리기",
+      "twist": "그날 처음으로 서로의 취향을 알게 된다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-18",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "더 신경 쓰이는 상황은?",
+      "optionA": "내 친구가 내 애인 구석구석 씻겨 주기",
+      "optionB": "애인이 내 친구 구석구석 씻겨 주기",
+      "twist": "둘 다 먼저 나에게 괜찮냐고 물어봤다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-19",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "이상형과 궁합 중 고른다면?",
+      "optionA": "이상형인데 속궁합 안 맞는 애인",
+      "optionB": "이상형은 아니지만 속궁합 최고",
+      "twist": "두 사람 모두 나와 생활 습관이 잘 맞는다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-20",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어떤 상대가 더 끌려?",
+      "optionA": "뭐든 처음 해 보는 사람",
+      "optionB": "뭐든 능숙한 사람",
+      "twist": "처음인 쪽은 잘 물어보고, 능숙한 쪽은 자기 방식이 확실하다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-21",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "하나를 선택한다면?",
+      "optionA": "금욕",
+      "optionB": "금식",
+      "twist": "기간을 반나절로 한정한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-22",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어디서 발견한 게 더 충격이야?",
+      "optionA": "애인 집에서 내 친구의 속옷 발견",
+      "optionB": "친구 집에서 내 애인 속옷 발견",
+      "twist": "둘이 설명하는 이유가 서로 다르다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-23",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "더 내 취향인 쪽은?",
+      "optionA": "낮져밤이",
+      "optionB": "낮이밤져",
+      "twist": "상대도 나와 똑같은 쪽을 고른다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-24",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "결혼 전 둘 중 하나라면?",
+      "optionA": "혼전순결",
+      "optionB": "혼전동거",
+      "twist": "결혼식 날짜까지 이미 정해 뒀다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-25",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽에 더 눈길이 가?",
+      "optionA": "상체가 훌륭한 애인",
+      "optionB": "하체가 훌륭한 애인",
+      "twist": "함께 운동할 종목도 상대가 고른다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-26",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽이 더 좋아?",
+      "optionA": "애인 구석구석 씻겨 주기",
+      "optionB": "씻김 당하기",
+      "twist": "다음번에는 서로 역할을 바꿔야 한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-27",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "스킨십할 때 더 편한 쪽은?",
+      "optionA": "취한 상태로 스킨십하기",
+      "optionB": "맨정신에 스킨십하기",
+      "twist": "둘 다 맨정신에 미리 동의했고 언제든 멈출 수 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-28",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘만의 시간을 보낸다면?",
+      "optionA": "주기적으로 대실",
+      "optionB": "날 잡아서 숙박",
+      "twist": "한 달에 쓸 수 있는 총예산이 같다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-29",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "모두 동의한 상황에서 고른다면?",
+      "optionA": "남이 사랑을 나누는 모습 내가 보기",
+      "optionB": "내가 사랑을 나누는 모습 남이 보기",
+      "twist": "서로 모르는 사이이고 다시는 마주칠 일이 없다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-30",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어떤 소통이 더 잘 맞아?",
+      "optionA": "대화하면서 하기",
+      "optionB": "몸으로만 대화하기",
+      "twist": "서로의 취향을 이미 잘 알고 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-31",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘 중 더 잘 맞는 빈도는?",
+      "optionA": "한 달에 한 번 하기",
+      "optionB": "하루에 세 번 하기",
+      "twist": "둘 다 원하는 날에만 만날 수 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-32",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어떤 애인이 더 나아?",
+      "optionA": "음소거 애인",
+      "optionB": "까마귀 애인 (옆방에서 민원 들어옴)",
+      "twist": "방음이 완벽한 집으로 이사한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-33",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어느 쪽이 더 꺼려져?",
+      "optionA": "양치 안 하고 키스하기",
+      "optionB": "안 씻고 사랑 나누기",
+      "twist": "한여름에 하루 종일 밖을 돌아다닌 날이라면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-34",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "더 선호하는 방식은?",
+      "optionA": "한 자세로 오래 하기",
+      "optionB": "1분마다 자세 바꾸기",
+      "twist": "둘 다 전체 시간은 똑같다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-35",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "만족도와 빈도 중 고른다면?",
+      "optionA": "한 달에 한 번 홍콩 가기",
+      "optionB": "그저 그렇게 매일 하기",
+      "twist": "한 달에 한 번인 쪽은 날짜를 미리 정해야 한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-36",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘 중 더 중요한 건?",
+      "optionA": "깊이",
+      "optionB": "속도",
+      "twist": "애인과 내 답이 정반대라면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-37",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "더 빨리 끝날까 봐 걱정되는 건?",
+      "optionA": "폰 배터리 1%",
+      "optionB": "애인 3분 컷",
+      "twist": "여행 첫날이고 충전기를 집에 두고 왔다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-38",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "어떤 조명이 더 편해?",
+      "optionA": "불 켜고 하기",
+      "optionB": "불 끄고 하기",
+      "twist": "밝기를 조절할 수 있는 조명이 있다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-39",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘 중 더 나은 시간은?",
+      "optionA": "본게임 1분",
+      "optionB": "본게임 1시간",
+      "twist": "다음 날 새벽에 둘 다 일어나야 한다면?",
+      "adultOnly": true
+    },
+    {
+      "id": "adult-40",
+      "packId": "adult",
+      "category": "19금·성인 연애",
+      "question": "둘 중 하나를 고른다면?",
+      "optionA": "크지만 힘없는 물건",
+      "optionB": "작지만 강력한 물건",
+      "twist": "다른 모든 면에서는 내 이상형과 똑같다면?",
+      "adultOnly": true
+    }
+  ]
+}
